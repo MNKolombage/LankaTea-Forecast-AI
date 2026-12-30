@@ -1,0 +1,38 @@
+{
+    "project_name": "LankaTea Forecast AI",
+    "selected_model": "Naive Forecast",
+    "target": "tea_price_usd_kg",
+    "features": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_6",
+        "lag_12",
+        "rolling_mean_3",
+        "rolling_mean_6",
+        "rolling_mean_12",
+        "rolling_std_3",
+        "rolling_std_6",
+        "price_change",
+        "month_sin",
+        "month_cos"
+    ],
+    "training_records": 632,
+    "testing_records": 159,
+    "deployment_training_records": 791,
+    "forecast_horizon_months": 1,
+    "last_observation": "2026-11-01",
+    "selection_metric": "Cross-validation MAE",
+    "best_lightgbm_parameters": {
+        "subsample": 0.8,
+        "reg_lambda": 0,
+        "reg_alpha": 0,
+        "num_leaves": 7,
+        "n_estimators": 400,
+        "min_child_samples": 10,
+        "max_depth": 3,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.7
+    },
+    "price_unit": "USD/kg"
+}
