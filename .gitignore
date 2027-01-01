@@ -5,15 +5,24 @@ venv/
 # Python cache
 __pycache__/
 *.pyc
+*.pyo
 
-# Jupyter Notebook
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
 # Environment variables
 .env
+.env.*
 
-# IDE settings
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE configuration
 .vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
 
 # Temporary files
 *.tmp
