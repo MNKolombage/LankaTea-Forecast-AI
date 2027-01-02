@@ -62,6 +62,64 @@ st.markdown(
         border-radius: 12px;
     }
 
+    /* Sidebar navigation */
+    [data-testid="stSidebar"] [aria-label="Navigation"] {
+        gap: 4px;
+    }
+
+    /* Navigation items */
+    [data-testid="stSidebar"] [aria-label="Navigation"]
+    [data-testid="stRadioOption"] {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px 14px;
+        border-left: 3px solid transparent;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+    }
+
+    /* Hide radio button circles */
+    [data-testid="stSidebar"] [aria-label="Navigation"]
+    [data-testid="stRadioOption"] > div > div:first-child {
+        display: none;
+    }
+
+    /* Navigation text */
+    [data-testid="stSidebar"] [aria-label="Navigation"]
+    [data-testid="stRadioOption"] p {
+        font-size: 15px;
+        font-weight: 500;
+        color: #466052;
+    }
+
+    /* Hover effect */
+    [data-testid="stSidebar"] [aria-label="Navigation"]
+    [data-testid="stRadioOption"]:hover {
+        background-color: #E5EFE5;
+    }
+
+    /* Active navigation tab */
+    [data-testid="stSidebar"] [aria-label="Navigation"]
+    [data-testid="stRadioOption"][data-selected="true"] {
+        background-color: #DCEBDC;
+        border-left-color: #2E7D32;
+    }
+
+    /* Active navigation text */
+    [data-testid="stSidebar"] [aria-label="Navigation"]
+    [data-testid="stRadioOption"][data-selected="true"] p {
+        color: #216B35;
+        font-weight: 600;
+    }
+
+    /* Keyboard navigation focus */
+    [data-testid="stSidebar"] [aria-label="Navigation"]
+    [data-testid="stRadioOption"]:focus-within {
+        outline: 2px solid #2E7D32;
+        outline-offset: -2px;
+    }
+
     </style>
     """,
     unsafe_allow_html=True
